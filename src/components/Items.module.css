@@ -1,0 +1,23 @@
+.Items{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   background-color: rgb(183, 178, 178);
+   padding: 0 15px;
+   margin-bottom: 15px;
+   border-radius: 10px;
+   height: 45px;
+}
+.Items:hover{
+    transform: scale(1.02);
+    background-color: burlywood;
+}
+.Items button{
+    background-color: transparent;
+    border: none;
+    width: 40px;
+    font-size: 25px;
+}
+.Items button:hover{
+    transform: scale(0.8);
+}
